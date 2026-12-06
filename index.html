@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Runway Rookie — Flight Training Simulator</title>
+    <meta name="description" content="A small-scale 3D flight simulator: start the engine, taxi, rotate, fly, stall and land a Cessna-style trainer." />
+    <script type="module" crossorigin src="./assets/index-C1o0Mtcd.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-BT7nITMm.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-B1nVuMMo.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="viewport"></canvas>
+
+      <!-- Modern supplementary HUD, drawn over the 3D view. -->
+      <div id="hud" class="hud" hidden></div>
+
+      <!-- Analog instrument panel, only shown in the cockpit view. -->
+      <div id="panel" class="panel" hidden></div>
+
+      <!-- Instructor and flight-status side panels. -->
+      <aside id="sidebar" class="sidebar" hidden>
+        <div id="instructor" class="instructor"></div>
+        <div id="status" class="status"></div>
+      </aside>
+
+      <!-- Training objectives, shown while a lesson is running. -->
+      <div id="objectives" class="objectives" hidden></div>
+
+      <!-- All menus, dialogs and the results report live here. -->
+      <div id="overlay" class="overlay" hidden></div>
+
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+      <div id="fatal" class="fatal" hidden></div>
+    </div>
+  </body>
+</html>
