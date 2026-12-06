@@ -1,0 +1,17 @@
+# dependencies and build output
+node_modules/
+dist/
+
+# test artifacts
+test-results/
+playwright-report/
+blob-storage/
+
+# local environment overrides
+*.local
+.env
+.env.*
+
+# OS noise
+Thumbs.db
+Desktop.ini

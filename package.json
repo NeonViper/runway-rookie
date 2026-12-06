@@ -1,0 +1,29 @@
+{
+  "name": "runway-rookie",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Runway Rookie — a small-scale 3D browser flight simulator built with Three.js, TypeScript and Vite.",
+  "scripts": {
+    "dev": "vite",
+    "dev:host": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:ui": "vitest --ui",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/three": "^0.180.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.0",
+    "vitest": "^3.2.0"
+  },
+  "packageManager": "pnpm@11.9.0"
+}
